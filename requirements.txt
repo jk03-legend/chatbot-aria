@@ -1,6 +1,7 @@
 fastapi
-torch
-transformers
-numpy
 uvicorn
-nltk
+torch
+librosa
+numpy
+soundfile
+openai-whisper
